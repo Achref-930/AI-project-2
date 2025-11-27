@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>Featured Products</h1>
+        <div class="theme-toggle">
+            <input type="checkbox" class="checkbox" id="checkbox">
+            <label for="checkbox" class="checkbox-label">
+                <i class="fas fa-moon"></i>
+                <i class="fas fa-sun"></i>
+                <span class="ball"></span>
+            </label>
+        </div>
+    </header>
+
+    <main>
+        <div class="gallery-container">
+            <!-- Card 1 -->
+            <div class="product-card fade-in">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Product 1">
+                </div>
+                <div class="card-content">
+                    <h3>Minimalist Watch</h3>
+                    <p>Elegant design for the modern professional. Features a genuine leather strap and water resistance.</p>
+                    <div class="card-footer">
+                        <span class="price">$129.99</span>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="product-card fade-in" style="animation-delay: 0.2s;">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Product 2">
+                </div>
+                <div class="card-content">
+                    <h3>Premium Headphones</h3>
+                    <p>Immersive sound quality with active noise cancellation. Perfect for music lovers and travelers.</p>
+                    <div class="card-footer">
+                        <span class="price">$249.99</span>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="product-card fade-in" style="animation-delay: 0.4s;">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Product 3">
+                </div>
+                <div class="card-content">
+                    <h3>Running Shoes</h3>
+                    <p>Lightweight and breathable with superior cushioning. Designed for maximum performance.</p>
+                    <div class="card-footer">
+                        <span class="price">$89.99</span>
+                        <button class="add-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
